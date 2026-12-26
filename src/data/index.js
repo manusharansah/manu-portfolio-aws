@@ -104,7 +104,7 @@ export const projects = [
     title: "EchoNote — Meeting Minutes",
     description: "Turns meeting audio into a transcript, structured minutes and a downloadable PDF. Whisper handles speech-to-text, a local Ollama model drafts the minutes, and the user can review and edit before export.",
     tech: ["FastAPI", "Whisper", "Ollama", "ReportLab", "React"],
-    github: "https://github.com/manusharansah/EchoNote",
+    github: null, // private repository
     featured: true,
   },
   {
@@ -124,7 +124,7 @@ export const projects = [
     title: "FocusFlow — Task & Focus Manager",
     description: "Task manager with JWT authentication, a Pomodoro-style focus timer, an analytics dashboard and a Stripe-powered subscription tier (test mode). Django REST backend with a React front end.",
     tech: ["Django REST", "React", "Stripe", "Recharts", "JWT"],
-    github: "https://github.com/manusharansah/FocusFlow",
+    github: null, // private repository
     featured: false,
   },
   {

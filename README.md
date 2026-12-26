@@ -1,15 +1,19 @@
-# Manu Sharan Kumar: Portfolio
+# Manu Sharan Kumar: Portfolio (AWS variant)
+
+> This is an older variant of my portfolio, kept for the AWS Student Builder Challenge. The current site is
+> <https://portfolio-website-psi-ebon-61.vercel.app>; some details here (title, certifications, skills) are out of date.
 
 This is my personal portfolio, built for the AWS Student Builder Challenge. It introduces who I am,
 shows the projects I have built, and explains how the site itself runs on AWS.
 
 **Live site:** https://main.d3qmau925109ff.amplifyapp.com
 
+![Home page](docs/home.png)
+
 ## What is on the site
 
 - **Home, Projects, Built on AWS and Contact** pages.
-- **Eight projects.** Public ones link to their code. VidyaChain, whose repository is private, links to
-  its live demo instead.
+- **Eight projects.** Those with public repositories link to their code; VidyaChain links to its live demo.
 - **Light and dark themes**, remembered between visits.
 - **A hidden terminal.** Press the backtick key (`` ` ``) or click the terminal button, then type `help`.
   Try `skills`, `projects`, `neofetch`, `quiz` or `theme retro`.
